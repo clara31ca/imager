@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Imager - Login</title>
+    <link rel="icon" type="image/png" href="#">
+    <link rel="stylesheet" type="text/css" href="styles.css">
+    <style>
+
+       
+
+        #root {
+            border: none;
+        }
+
+        h2 {
+            text-align: center;
+        }
+        .login-form {
+            max-width: 400px;
+            margin: 40px auto 40px auto;
+            padding: 20px;
+            border: 1px solid white;
+            border-radius: 5px;
+        }
+        .login-form label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: bold;
+        }
+        .login-form input[type="text"],
+        .login-form input[type="password"] {
+            width: 100%;
+            padding: 8px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        .login-form button {
+            width: 100%;
+            padding: 10px;
+            background-color: white;
+            color: black;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        .login-form button:hover {
+            background-color: #353635;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+        <div id="root">
+        <nav>
+            <h1><a href="index.html">Imager</a></h1>
+            <ul>
+                <li><a href="account-creation.html">Criar Conta</a></li>
+            </ul>
+        </nav>
+
+
+        <main>
+            <section class="stickers">
+                <div class="login-form">
+                    <h2>Login</h2>
+                    <form action="/login" method="post">
+                        <p>
+                            <label for="username">Usuário:</label>
+                            <input type="text" id="username" name="username" required>
+                        </p>
+                        <p>
+                            <label for="password">Senha:</label>
+                            <input type="password" id="password" name="password" required>
+                        </p>
+                        <p>
+                            <button type="submit">Enviar</button>
+                        </p>
+                    </form>                    
+
+                    
+                </div>
+            </section>
+        </main>
+    </div>
+</body>
+</html>

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Imager: Seu compartilhador de imagens de What's App</title>
+    <link rel="icon" type="image/png" href="#">
+    <link rel="stylesheet" type="text/css" href="styles.css">
+    <style>
+        .sticker-grid {
+            display: grid;
+            grid-template-rows: repeat(auto-fill, minmax(150px, 1fr));
+            grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+            gap: 15px;
+            padding: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div id="root">
+        <nav>
+            <h1><a href="index.html">Imager</a></h1>
+            <ul>
+                <li><a href="login.html">Login</a></li>
+                <li><a href="account-creation.html">Criar Conta</a></li>
+            </ul>
+        </nav>
+        <div id="search-container">
+            <form action="/search" method="get" class="search-form">
+                <input type="search" id="search-term" name="query" placeholder="Pesquisar imagem" required>
+                <button type="submit" class="search-button">
+                    <img src="lupa-icon.svg" alt="Ícone de Lupa - Pesquisar" width="20" height="20">
+                </button>
+            </form>
+        </div>
+
+        <main>
+            <section class="stickers">
+                <h2>Últimas imagens publicadas</h2>
+                <div class="sticker-grid">                    
+                    <div class="sticker-item">
+                        <img src="example-image1.jpg" alt="Imagem Exemplo 1">
+                    </div>
+                    <div class="sticker-item">
+                        <img src="example-image2.jpg" alt="Imagem Exemplo 2">
+                    </div>
+                    <div class="sticker-item">
+                        <img src="example-image3.jpg" alt="Imagem Exemplo 3">
+                    </div>
+                    <div class="sticker-item">
+                        <img src="example-image4.jpg" alt="Imagem Exemplo 4">
+                    </div>
+                    <div class="sticker-item">
+                        <img src="example-image5.jpg" alt="Imagem Exemplo 5">
+                    </div>
+                    <div class="sticker-item">
+                        <img src="example-image6.jpg" alt="Imagem Exemplo 6">
+                    </div>
+                                        <div class="sticker-item">
+                        <img src="example-image1.jpg" alt="Imagem Exemplo 1">
+                    </div>
+                    <div class="sticker-item">
+                        <img src="example-image2.jpg" alt="Imagem Exemplo 2">
+                    </div>
+                    <div class="sticker-item">
+                        <img src="example-image3.jpg" alt="Imagem Exemplo 3">
+                    </div>
+                    <div class="sticker-item">
+                        <img src="example-image4.jpg" alt="Imagem Exemplo 4">
+                    </div>
+                    <div class="sticker-item">
+                        <img src="example-image5.jpg" alt="Imagem Exemplo 5">
+                    </div>
+                    <div class="sticker-item">
+                        <img src="example-image6.jpg" alt="Imagem Exemplo 6">
+                    </div>
+                    
+                </div>
+            </section>
+        </main>
+    </div>
+</body>
+
